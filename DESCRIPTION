@@ -19,3 +19,5 @@ Imports:
     leaflet,
     magrittr,
     shiny
+URL: https://github.com/hugo-lep/radar24
+BugReports: https://github.com/hugo-lep/radar24/issues
